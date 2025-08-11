@@ -1,3 +1,5 @@
+#define _XOPEN_SOURCE 700
+#include <stdio.h>
 /*   (C) Copyright 2001, 2002, 2003, 2004, 2005, 2006, 2007 Stijn van Dongen
  *
  * This file is part of Zoem. You can redistribute and/or modify Zoem under the
